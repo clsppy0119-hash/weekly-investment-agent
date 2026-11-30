@@ -1,19 +1,19 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-27T07:38:12.130692+00:00",
+  "updatedAt": "2026-11-30T07:18:16.429122+00:00",
   "providers": {
     "finmind": {
       "provider": "FinMind",
       "credential": "FINMIND_TOKEN",
-      "verifiedAt": "2026-11-27T07:38:13.689129+00:00",
+      "verifiedAt": "2026-11-30T07:18:17.897263+00:00",
       "probes": {
         "TaiwanStockInfo": {
           "rows": 4400
         },
         "TaiwanStockPrice": {
-          "rows": 461,
+          "rows": 462,
           "firstDate": "2025-01-02",
-          "lastDate": "2026-11-27"
+          "lastDate": "2026-11-30"
         }
       }
     }
