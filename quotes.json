@@ -31,198 +31,38 @@
       "sourceDataset": "TaiwanStockFinancialStatements,TaiwanStockBalanceSheet,TaiwanStockInfo",
       "dataset": "TaiwanStockFinancialStatements,TaiwanStockBalanceSheet,TaiwanStockInfo",
       "endpoint": "https://api.finmindtrade.com/api/v4/data",
-      "scopeHash": "0c1f821fa6262d963dcb82db2002b3b7dd2fe0863c5290d08f94866c35540f95",
+      "scopeHash": "bb20a6a3a13f22df9230223fa3ac682952fe4ecd0c07c9e8b75f10766c88a299",
       "observationTime": null,
-      "effectiveDate": "None",
-      "availableAt": null,
-      "retrievedAt": "2026-11-30T07:18:38.516678+00:00",
-      "ingestedAt": "2026-11-30T07:18:38.516678+00:00",
+      "effectiveDate": "2026-09-30",
+      "availableAt": "2026-11-14",
+      "retrievedAt": "2026-12-01T15:13:30.388936+00:00",
+      "ingestedAt": "2026-12-01T15:13:30.388936+00:00",
       "timezone": "UTC",
-      "contentHash": "221a5c5a8d7b692bcdb938a1d8f4274bfdc6daf88224ac9e768b8edaffd717a9",
-      "schemaHash": "17f536ca3a3bdc5f1f32de14628015a61fcaebc0dc317759400ee7ce86885688",
+      "contentHash": "f47ef74ec99e1f3867a2631d4b1fd5a38ea7612dd5441bd2e7a0469c9fdd507c",
+      "schemaHash": "137c412c10c0401351fb8d5d9d0799bff8fa450a32c819e80d1a09c1d4077a66",
       "status": "success",
-      "quality": "as_of_missing",
+      "quality": "conflict_unresolved",
       "conflictStatus": "conflict_unresolved",
       "visibility": "private_cache",
       "sourceDisagreements": {
-        "9919": {
+        "9962": {
           "eps": {
-            "openData": -1.89,
-            "finmind": -2.84
+            "openData": 0.41,
+            "finmind": 0.49
           }
         },
-        "9918": {
+        "9960": {
           "eps": {
-            "openData": 2.11,
-            "finmind": 2.42
-          }
-        },
-        "9921": {
-          "eps": {
-            "openData": 1.96,
-            "finmind": 1.49
-          }
-        },
-        "9924": {
-          "eps": {
-            "openData": 2.23,
-            "finmind": 3.17
-          }
-        },
-        "9926": {
-          "eps": {
-            "openData": 2.55,
-            "finmind": 2.93
-          }
-        },
-        "9925": {
-          "eps": {
-            "openData": 3.16,
-            "finmind": 3.49
-          }
-        },
-        "9927": {
-          "eps": {
-            "openData": 3.18,
-            "finmind": 4.84
-          }
-        },
-        "9928": {
-          "eps": {
-            "openData": -1.39,
-            "finmind": -1.58
-          }
-        },
-        "9929": {
-          "eps": {
-            "openData": 0.66,
-            "finmind": 0.78
-          }
-        },
-        "9930": {
-          "eps": {
-            "openData": 3.21,
-            "finmind": 4.32
-          }
-        },
-        "9931": {
-          "eps": {
-            "openData": 2.32,
-            "finmind": 2.9
-          }
-        },
-        "9933": {
-          "eps": {
-            "openData": 4.86,
-            "finmind": 7.01
-          }
-        },
-        "9934": {
-          "eps": {
-            "openData": 0.87,
-            "finmind": 0.69
-          }
-        },
-        "9935": {
-          "eps": {
-            "openData": 1.87,
-            "finmind": 2.5
-          }
-        },
-        "9937": {
-          "eps": {
-            "openData": 1.92,
-            "finmind": 2.54
-          }
-        },
-        "9939": {
-          "eps": {
-            "openData": 9.84,
-            "finmind": 11.34
-          }
-        },
-        "9938": {
-          "eps": {
-            "openData": 1.98,
-            "finmind": 2.71
-          }
-        },
-        "9940": {
-          "eps": {
-            "openData": 0.92,
-            "finmind": 1.14
-          }
-        },
-        "9941": {
-          "eps": {
-            "openData": 5.79,
-            "finmind": 7.75
-          }
-        },
-        "9942": {
-          "eps": {
-            "openData": 7.35,
-            "finmind": 9.47
-          }
-        },
-        "9943": {
-          "eps": {
-            "openData": 3.54,
-            "finmind": 5.89
-          }
-        },
-        "9944": {
-          "eps": {
-            "openData": 0.73,
-            "finmind": 0.68
-          }
-        },
-        "9945": {
-          "eps": {
-            "openData": 5.14,
-            "finmind": 6.4
-          }
-        },
-        "9946": {
-          "eps": {
-            "openData": 2.86,
-            "finmind": 4.69
-          }
-        },
-        "9949": {
-          "eps": {
-            "openData": -0.31,
-            "finmind": -0.52
-          }
-        },
-        "9950": {
-          "eps": {
-            "openData": -0.5,
-            "finmind": -0.33
-          }
-        },
-        "9951": {
-          "eps": {
-            "openData": 3.22,
-            "finmind": 4.9
-          }
-        },
-        "9955": {
-          "eps": {
-            "openData": 1.1,
-            "finmind": 2.01
-          }
-        },
-        "9958": {
-          "eps": {
-            "openData": 5.0,
-            "finmind": 6.8
+            "openData": 1.2,
+            "finmind": 1.89
           }
         }
       },
-      "snapshotContentHash": "0fcc419541421783592329de2412c5fc05c64226ae608477b8811bfcd44cbc70",
+      "snapshotContentHash": "74f0bddb6a73069ffbe7e3b1c9173d8d7ae85393f5a5e787156abdf7e272c190",
       "snapshotSchemaHash": "9beca3fae5d00cde5bd532754fb89ed74e697faa39bf35b0a511e657af53c572",
-      "snapshotCodeCount": 2838
+      "snapshotCodeCount": 2838,
+      "availableAtBasis": "public no later than this: the earlier of the statutory TWSE filing deadline for the reported period and the date the rows were held",
+      "statutoryDeadline": "2026-11-14"
     }
   },
   "quotes": {
@@ -184438,12 +184278,15 @@
       "cumulativeRevenueYoY": 0.32844962388094195,
       "revenuePeriod": "11510",
       "industry": "運動休閒類",
-      "financialPeriod": "115Q3",
-      "financialSource": "TWSE/TPEx",
-      "eps": 1.2,
-      "roe": 7.664785469319745,
-      "roeBasis": "opendata_annualised_over_closing_equity",
-      "debtRatio": 33.89195760239847
+      "financialPeriod": "2026-09-30",
+      "financialSource": "FinMind 授權基本面資料",
+      "eps": 1.89,
+      "roe": 9.62,
+      "roeBasis": "finmind_ttm_over_average_equity",
+      "debtRatio": 33.89,
+      "financialHistoryYears": 6,
+      "financialUpdatedAt": "2026-12-01T15:13:30.384939+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "9962": {
       "pe": 18.78,
@@ -184455,12 +184298,15 @@
       "cumulativeRevenueYoY": -0.9273760171963765,
       "revenuePeriod": "11510",
       "industry": "鋼鐵工業",
-      "financialPeriod": "115Q3",
-      "financialSource": "TWSE/TPEx",
-      "eps": 0.41,
-      "roe": 4.510540858377756,
-      "debtRatio": 25.966433136668183,
-      "roeBasis": "opendata_annualised_over_closing_equity"
+      "financialPeriod": "2026-09-30",
+      "financialSource": "FinMind 授權基本面資料",
+      "eps": 0.49,
+      "roe": 4.12,
+      "debtRatio": 25.97,
+      "roeBasis": "finmind_ttm_over_average_equity",
+      "financialHistoryYears": 6,
+      "financialUpdatedAt": "2026-12-01T15:13:30.367310+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "1260": {
       "market": "emerging",
@@ -186931,7 +186777,16 @@
     },
     "7889": {
       "market": "emerging",
-      "industry": "食品工業"
+      "industry": "食品工業",
+      "eps": 6.54,
+      "roe": 31.98,
+      "debtRatio": 42.47,
+      "financialPeriod": "2026-09-30",
+      "financialHistoryYears": 3,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-01T15:13:30.122799+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。",
+      "roeBasis": "finmind_ttm_over_average_equity"
     },
     "7890": {
       "market": "emerging",

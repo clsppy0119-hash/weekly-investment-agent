@@ -2,56 +2,29 @@
   "scope": "自動產業隊列：半導體優先，完成後依序電子其他、金融、傳產與其他、興櫃；候選股在當前隊列中優先。",
   "strategy": "industry-queue-v3",
   "credentialMode": "authenticated",
-  "updatedAt": "2026-11-30T07:18:38.515061+00:00",
+  "updatedAt": "2026-12-01T15:13:30.387580+00:00",
   "activeStage": "傳產與其他",
   "universeCodes": 2838,
-  "currentStageCodes": 1441,
+  "currentStageCodes": 1443,
   "queriedCodes": [
-    "9918",
-    "9919",
-    "9921",
-    "9924",
-    "9925",
-    "9926",
-    "9927",
-    "9928",
-    "9929",
-    "9930",
-    "9931",
-    "9933",
-    "9934",
-    "9935",
-    "9937",
-    "9938",
-    "9939",
-    "9940",
-    "9941",
-    "9941A",
-    "9942",
-    "9943",
-    "9944",
-    "9945",
-    "9946",
-    "9949",
-    "9950",
-    "9951",
-    "9955",
-    "9958"
+    "7889",
+    "9960",
+    "9962"
   ],
   "priorityCodes": [],
-  "successfulCodes": 30,
-  "enrichedCodes": 2097,
-  "remainingCodes": 741,
+  "successfulCodes": 3,
+  "enrichedCodes": 2098,
+  "remainingCodes": 740,
   "stageCoverage": {
     "半導體": {
-      "total": 164,
+      "total": 167,
       "reviewed": 171,
       "remaining": 0
     },
     "電子其他": {
-      "total": 950,
+      "total": 946,
       "reviewed": 930,
-      "remaining": 20
+      "remaining": 16
     },
     "金融": {
       "total": 63,
@@ -59,197 +32,35 @@
       "remaining": 0
     },
     "傳產與其他": {
-      "total": 1441,
-      "reviewed": 1440,
-      "remaining": 1
+      "total": 1443,
+      "reviewed": 1443,
+      "remaining": 0
     },
     "興櫃": {
-      "total": 220,
+      "total": 219,
       "reviewed": 0,
-      "remaining": 220
+      "remaining": 219
     }
   },
   "failures": {},
   "sourceDisagreements": {
-    "9919": {
+    "9962": {
       "eps": {
-        "openData": -1.89,
-        "finmind": -2.84
+        "openData": 0.41,
+        "finmind": 0.49
       }
     },
-    "9918": {
+    "9960": {
       "eps": {
-        "openData": 2.11,
-        "finmind": 2.42
-      }
-    },
-    "9921": {
-      "eps": {
-        "openData": 1.96,
-        "finmind": 1.49
-      }
-    },
-    "9924": {
-      "eps": {
-        "openData": 2.23,
-        "finmind": 3.17
-      }
-    },
-    "9926": {
-      "eps": {
-        "openData": 2.55,
-        "finmind": 2.93
-      }
-    },
-    "9925": {
-      "eps": {
-        "openData": 3.16,
-        "finmind": 3.49
-      }
-    },
-    "9927": {
-      "eps": {
-        "openData": 3.18,
-        "finmind": 4.84
-      }
-    },
-    "9928": {
-      "eps": {
-        "openData": -1.39,
-        "finmind": -1.58
-      }
-    },
-    "9929": {
-      "eps": {
-        "openData": 0.66,
-        "finmind": 0.78
-      }
-    },
-    "9930": {
-      "eps": {
-        "openData": 3.21,
-        "finmind": 4.32
-      }
-    },
-    "9931": {
-      "eps": {
-        "openData": 2.32,
-        "finmind": 2.9
-      }
-    },
-    "9933": {
-      "eps": {
-        "openData": 4.86,
-        "finmind": 7.01
-      }
-    },
-    "9934": {
-      "eps": {
-        "openData": 0.87,
-        "finmind": 0.69
-      }
-    },
-    "9935": {
-      "eps": {
-        "openData": 1.87,
-        "finmind": 2.5
-      }
-    },
-    "9937": {
-      "eps": {
-        "openData": 1.92,
-        "finmind": 2.54
-      }
-    },
-    "9939": {
-      "eps": {
-        "openData": 9.84,
-        "finmind": 11.34
-      }
-    },
-    "9938": {
-      "eps": {
-        "openData": 1.98,
-        "finmind": 2.71
-      }
-    },
-    "9940": {
-      "eps": {
-        "openData": 0.92,
-        "finmind": 1.14
-      }
-    },
-    "9941": {
-      "eps": {
-        "openData": 5.79,
-        "finmind": 7.75
-      }
-    },
-    "9942": {
-      "eps": {
-        "openData": 7.35,
-        "finmind": 9.47
-      }
-    },
-    "9943": {
-      "eps": {
-        "openData": 3.54,
-        "finmind": 5.89
-      }
-    },
-    "9944": {
-      "eps": {
-        "openData": 0.73,
-        "finmind": 0.68
-      }
-    },
-    "9945": {
-      "eps": {
-        "openData": 5.14,
-        "finmind": 6.4
-      }
-    },
-    "9946": {
-      "eps": {
-        "openData": 2.86,
-        "finmind": 4.69
-      }
-    },
-    "9949": {
-      "eps": {
-        "openData": -0.31,
-        "finmind": -0.52
-      }
-    },
-    "9950": {
-      "eps": {
-        "openData": -0.5,
-        "finmind": -0.33
-      }
-    },
-    "9951": {
-      "eps": {
-        "openData": 3.22,
-        "finmind": 4.9
-      }
-    },
-    "9955": {
-      "eps": {
-        "openData": 1.1,
-        "finmind": 2.01
-      }
-    },
-    "9958": {
-      "eps": {
-        "openData": 5.0,
-        "finmind": 6.8
+        "openData": 1.2,
+        "finmind": 1.89
       }
     }
   },
   "metrics": {
-    "eps": 2101,
-    "roe": 2097,
-    "debtRatio": 2130
+    "eps": 2102,
+    "roe": 2098,
+    "debtRatio": 2131
   },
-  "fiveYearHistory": 1994
+  "fiveYearHistory": 1996
 }
