@@ -2,29 +2,56 @@
   "scope": "自動產業隊列：半導體優先，完成後依序電子其他、金融、傳產與其他、興櫃；候選股在當前隊列中優先。",
   "strategy": "industry-queue-v3",
   "credentialMode": "authenticated",
-  "updatedAt": "2026-12-01T15:13:30.387580+00:00",
-  "activeStage": "傳產與其他",
+  "updatedAt": "2026-12-02T20:55:29.713812+00:00",
+  "activeStage": "興櫃",
   "universeCodes": 2838,
-  "currentStageCodes": 1443,
+  "currentStageCodes": 219,
   "queriedCodes": [
-    "7889",
-    "9960",
-    "9962"
+    "1260",
+    "1269",
+    "1271",
+    "1293",
+    "1343",
+    "1480",
+    "1594",
+    "2071",
+    "2245",
+    "2644",
+    "2733",
+    "2741",
+    "2758",
+    "2760",
+    "2761",
+    "2940",
+    "2942",
+    "3184",
+    "4115",
+    "4117",
+    "4150",
+    "4170",
+    "4172",
+    "4186",
+    "4194",
+    "4197",
+    "4431",
+    "4544",
+    "4546",
+    "4553"
   ],
   "priorityCodes": [],
-  "successfulCodes": 3,
-  "enrichedCodes": 2098,
-  "remainingCodes": 740,
+  "successfulCodes": 30,
+  "enrichedCodes": 2128,
+  "remainingCodes": 710,
   "stageCoverage": {
     "半導體": {
-      "total": 167,
+      "total": 171,
       "reviewed": 171,
       "remaining": 0
     },
     "電子其他": {
-      "total": 946,
+      "total": 943,
       "reviewed": 930,
-      "remaining": 16
+      "remaining": 13
     },
     "金融": {
       "total": 63,
@@ -32,35 +59,22 @@
       "remaining": 0
     },
     "傳產與其他": {
-      "total": 1443,
+      "total": 1442,
       "reviewed": 1443,
       "remaining": 0
     },
     "興櫃": {
       "total": 219,
-      "reviewed": 0,
-      "remaining": 219
+      "reviewed": 30,
+      "remaining": 189
     }
   },
   "failures": {},
-  "sourceDisagreements": {
-    "9962": {
-      "eps": {
-        "openData": 0.41,
-        "finmind": 0.49
-      }
-    },
-    "9960": {
-      "eps": {
-        "openData": 1.2,
-        "finmind": 1.89
-      }
-    }
-  },
+  "sourceDisagreements": {},
   "metrics": {
-    "eps": 2102,
-    "roe": 2098,
-    "debtRatio": 2131
+    "eps": 2132,
+    "roe": 2128,
+    "debtRatio": 2161
   },
-  "fiveYearHistory": 1996
+  "fiveYearHistory": 2026
 }
