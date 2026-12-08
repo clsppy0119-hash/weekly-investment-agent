@@ -2,56 +2,56 @@
   "scope": "自動產業隊列：半導體優先，完成後依序電子其他、金融、傳產與其他、興櫃；候選股在當前隊列中優先。",
   "strategy": "industry-queue-v3",
   "credentialMode": "authenticated",
-  "updatedAt": "2026-12-07T07:16:08.399990+00:00",
+  "updatedAt": "2026-12-08T10:28:20.170157+00:00",
   "activeStage": "興櫃",
   "universeCodes": 2838,
   "currentStageCodes": 219,
   "queriedCodes": [
-    "6650",
-    "6659",
-    "6660",
-    "6665",
-    "6676",
-    "6677",
-    "6696",
-    "6704",
-    "6705",
-    "6709",
-    "6723",
-    "6734",
-    "6744",
-    "6748",
-    "6758",
-    "6780",
-    "6793",
-    "6797",
-    "6798",
-    "6808",
-    "6810",
-    "6814",
-    "6815",
-    "6817",
-    "6827",
-    "6832",
-    "6839",
-    "6847",
-    "6848",
-    "6850"
+    "6857",
+    "6864",
+    "6876",
+    "6879",
+    "6886",
+    "6891",
+    "6892",
+    "6911",
+    "6912",
+    "6917",
+    "6926",
+    "6932",
+    "6935",
+    "6939",
+    "6946",
+    "6959",
+    "6963",
+    "6972",
+    "6973",
+    "6976",
+    "6977",
+    "6987",
+    "6990",
+    "6995",
+    "6999",
+    "7418",
+    "7422",
+    "7427",
+    "7443",
+    "7507"
   ],
   "priorityCodes": [],
   "successfulCodes": 30,
-  "enrichedCodes": 2188,
-  "remainingCodes": 650,
+  "enrichedCodes": 2216,
+  "remainingCodes": 622,
   "stageCoverage": {
     "半導體": {
-      "total": 165,
+      "total": 174,
       "reviewed": 171,
-      "remaining": 0
+      "remaining": 3
     },
     "電子其他": {
-      "total": 949,
+      "total": 937,
       "reviewed": 930,
-      "remaining": 19
+      "remaining": 7
     },
     "金融": {
       "total": 63,
@@ -59,22 +59,22 @@
       "remaining": 0
     },
     "傳產與其他": {
-      "total": 1442,
+      "total": 1445,
       "reviewed": 1443,
-      "remaining": 0
+      "remaining": 2
     },
     "興櫃": {
       "total": 219,
-      "reviewed": 90,
-      "remaining": 129
+      "reviewed": 120,
+      "remaining": 99
     }
   },
   "failures": {},
   "sourceDisagreements": {},
   "metrics": {
-    "eps": 2192,
-    "roe": 2188,
-    "debtRatio": 2221
+    "eps": 2220,
+    "roe": 2216,
+    "debtRatio": 2251
   },
-  "fiveYearHistory": 2086
+  "fiveYearHistory": 2111
 }
