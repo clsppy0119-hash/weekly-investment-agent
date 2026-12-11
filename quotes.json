@@ -31,21 +31,21 @@
       "sourceDataset": "TaiwanStockFinancialStatements,TaiwanStockBalanceSheet,TaiwanStockInfo",
       "dataset": "TaiwanStockFinancialStatements,TaiwanStockBalanceSheet,TaiwanStockInfo",
       "endpoint": "https://api.finmindtrade.com/api/v4/data",
-      "scopeHash": "e8ed71aad4c1a2b5498e0ae8778b052b9de2dd061ea1a89713b5a5d6154a26fa",
+      "scopeHash": "0d106b6d92f0e7b7b2619b975c8e1ad167fad0bbd6b4d7ee438961f9148b4f86",
       "observationTime": null,
       "effectiveDate": "2026-09-30",
       "availableAt": "2026-11-14",
-      "retrievedAt": "2026-12-10T13:52:26.064874+00:00",
-      "ingestedAt": "2026-12-10T13:52:26.064874+00:00",
+      "retrievedAt": "2026-12-11T14:24:14.863444+00:00",
+      "ingestedAt": "2026-12-11T14:24:14.863444+00:00",
       "timezone": "UTC",
-      "contentHash": "008706ba5001c53ebeb696ec608b0c2c6d92fe943d7ac57c46e5e904b47859b9",
-      "schemaHash": "a8398104861ec1b1b0abf45608b6bef42259272fd9f985630027252a596f0a0c",
+      "contentHash": "f9da23821923965c3d601beb16b64764fb64bb64984c25af371508ab68feb7d1",
+      "schemaHash": "c652c7194f20c45cc33b5571f3996ad47a8ad5a855fe5976fa970be3c08ffef5",
       "status": "success",
       "quality": "verified",
       "conflictStatus": "no_conflict",
       "visibility": "private_cache",
       "sourceDisagreements": {},
-      "snapshotContentHash": "1818965fcbc3bd8ccc5ab872868eedfd42e84e123e31905a829ff09bbb8c3244",
+      "snapshotContentHash": "2a4e55d8d7ef0cb1794d2d735d5b158f90482207c9eff1172cbf821ef76728cf",
       "snapshotSchemaHash": "9beca3fae5d00cde5bd532754fb89ed74e697faa39bf35b0a511e657af53c572",
       "snapshotCodeCount": 2838,
       "availableAtBasis": "public no later than this: the earlier of the statutory TWSE filing deadline for the reported period and the date the rows were held",
@@ -188284,11 +188284,29 @@
     },
     "7878": {
       "market": "emerging",
-      "industry": "生技醫療業"
+      "industry": "生技醫療業",
+      "eps": -5.66,
+      "roe": -48.32,
+      "debtRatio": 2.91,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 3,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:03.858053+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。",
+      "roeBasis": "finmind_ttm_over_average_equity"
     },
     "7879": {
       "market": "emerging",
-      "industry": "電機機械"
+      "industry": "電機機械",
+      "eps": 2.07,
+      "roe": 8.51,
+      "debtRatio": 29.26,
+      "financialPeriod": "2026-09-30",
+      "financialHistoryYears": 3,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:03.859851+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。",
+      "roeBasis": "finmind_ttm_over_average_equity"
     },
     "7880": {
       "market": "emerging",
@@ -188302,15 +188320,42 @@
     },
     "7881": {
       "market": "emerging",
-      "industry": "生技醫療業"
+      "industry": "生技醫療業",
+      "eps": 6.65,
+      "roe": 41.61,
+      "debtRatio": 41.05,
+      "financialPeriod": "2026-09-30",
+      "financialHistoryYears": 3,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:04.133298+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。",
+      "roeBasis": "finmind_ttm_over_average_equity"
     },
     "7882": {
       "market": "emerging",
-      "industry": "其他"
+      "industry": "其他",
+      "eps": 4.56,
+      "roe": 38.54,
+      "debtRatio": 11.94,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 3,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:05.043110+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。",
+      "roeBasis": "finmind_ttm_over_average_equity"
     },
     "7883": {
       "market": "emerging",
-      "industry": "觀光餐旅"
+      "industry": "觀光餐旅",
+      "eps": 18.34,
+      "roe": 34.35,
+      "debtRatio": 69.4,
+      "financialPeriod": "2026-09-30",
+      "financialHistoryYears": 4,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:05.318478+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。",
+      "roeBasis": "finmind_ttm_over_average_equity"
     },
     "7885": {
       "market": "emerging",
@@ -188347,7 +188392,16 @@
     },
     "7888": {
       "market": "emerging",
-      "industry": "生技醫療業"
+      "industry": "生技醫療業",
+      "eps": -11.13,
+      "roe": -87.49,
+      "debtRatio": 2.2,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 3,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:05.317252+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。",
+      "roeBasis": "finmind_ttm_over_average_equity"
     },
     "7889": {
       "market": "emerging",
@@ -188364,11 +188418,29 @@
     },
     "7890": {
       "market": "emerging",
-      "industry": "綠能環保"
+      "industry": "綠能環保",
+      "eps": 4.67,
+      "roe": 18.54,
+      "debtRatio": 35.68,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 3,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:06.283944+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。",
+      "roeBasis": "finmind_ttm_over_average_equity"
     },
     "7891": {
       "market": "emerging",
-      "industry": "生技醫療業"
+      "industry": "生技醫療業",
+      "eps": -6.63,
+      "roe": -101.78,
+      "debtRatio": 2.9,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 3,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:06.416124+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。",
+      "roeBasis": "finmind_ttm_over_average_equity"
     },
     "7892": {
       "market": "emerging",
@@ -188409,7 +188481,16 @@
     },
     "7895": {
       "market": "emerging",
-      "industry": "農業科技"
+      "industry": "農業科技",
+      "eps": 5.79,
+      "roe": 30.96,
+      "debtRatio": 59.35,
+      "financialPeriod": "2026-09-30",
+      "financialHistoryYears": 3,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:06.585648+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。",
+      "roeBasis": "finmind_ttm_over_average_equity"
     },
     "7896": {
       "market": "emerging",
@@ -188426,7 +188507,16 @@
     },
     "7897": {
       "market": "emerging",
-      "industry": "綠能環保"
+      "industry": "綠能環保",
+      "eps": -0.8,
+      "roe": -10.91,
+      "debtRatio": 55.31,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 3,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:07.464035+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。",
+      "roeBasis": "finmind_ttm_over_average_equity"
     },
     "7898": {
       "market": "emerging",
@@ -188463,7 +188553,16 @@
     },
     "7902": {
       "market": "emerging",
-      "industry": "生技醫療業"
+      "industry": "生技醫療業",
+      "eps": -0.76,
+      "roe": -51.34,
+      "debtRatio": 8.06,
+      "financialPeriod": "2026-09-30",
+      "financialHistoryYears": 4,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:07.631319+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。",
+      "roeBasis": "finmind_ttm_over_average_equity"
     },
     "7904": {
       "market": "emerging",
@@ -188500,7 +188599,13 @@
     },
     "7911": {
       "market": "emerging",
-      "industry": "綠能環保"
+      "industry": "綠能環保",
+      "debtRatio": 45.04,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 2,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:07.764050+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "7912": {
       "market": "emerging",
@@ -188564,19 +188669,43 @@
     },
     "7920": {
       "market": "emerging",
-      "industry": "生技醫療業"
+      "industry": "生技醫療業",
+      "debtRatio": 4.03,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 2,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:08.763617+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "7921": {
       "market": "emerging",
-      "industry": "綠能環保"
+      "industry": "綠能環保",
+      "debtRatio": 50.56,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 2,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:08.997918+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "7922": {
       "market": "emerging",
-      "industry": "綠能環保"
+      "industry": "綠能環保",
+      "debtRatio": 64.94,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 2,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:09.998232+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "7924": {
       "market": "emerging",
-      "industry": "生技醫療業"
+      "industry": "生技醫療業",
+      "debtRatio": 38.45,
+      "financialPeriod": "2026-09-30",
+      "financialHistoryYears": 2,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:09.987063+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "7926": {
       "market": "emerging",
@@ -188590,7 +188719,13 @@
     },
     "7927": {
       "market": "emerging",
-      "industry": "電機機械"
+      "industry": "電機機械",
+      "debtRatio": 37.83,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 2,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:11.138350+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "7928": {
       "market": "emerging",
@@ -188624,11 +188759,23 @@
     },
     "7931": {
       "market": "emerging",
-      "industry": "綠能環保"
+      "industry": "綠能環保",
+      "debtRatio": 72.0,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 2,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:11.064695+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "7933": {
       "market": "emerging",
-      "industry": "其他"
+      "industry": "其他",
+      "debtRatio": 57.33,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 2,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:11.358857+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "7935": {
       "market": "emerging",
@@ -192134,7 +192281,13 @@
     },
     "7925": {
       "market": "emerging",
-      "industry": "電機機械"
+      "industry": "電機機械",
+      "debtRatio": 30.46,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 2,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:10.161782+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "711137": {
       "industry": "所有證券",
@@ -192334,7 +192487,13 @@
     },
     "7942": {
       "market": "emerging",
-      "industry": "電機機械"
+      "industry": "電機機械",
+      "debtRatio": 63.97,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 2,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:12.305256+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "020001": {
       "industry": "指數投資證券(ETN)",
@@ -192400,7 +192559,13 @@
     },
     "7944": {
       "market": "emerging",
-      "industry": "綠能環保"
+      "industry": "綠能環保",
+      "debtRatio": 82.08,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 2,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:12.526957+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "7945": {
       "market": "emerging",
@@ -192422,7 +192587,13 @@
     },
     "7914": {
       "market": "emerging",
-      "industry": "綠能環保"
+      "industry": "綠能環保",
+      "debtRatio": 66.4,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 2,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:08.661924+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "00411A": {
       "industry": "上櫃ETF",
@@ -192520,7 +192691,13 @@
     },
     "7934": {
       "market": "emerging",
-      "industry": "綠能環保"
+      "industry": "綠能環保",
+      "debtRatio": 46.47,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 3,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:12.211621+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "7947": {
       "market": "emerging",
@@ -192528,7 +192705,13 @@
     },
     "7949": {
       "market": "emerging",
-      "industry": "建材營造"
+      "industry": "建材營造",
+      "debtRatio": 29.64,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 2,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:13.339036+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "7950": {
       "market": "emerging",
@@ -192561,7 +192744,13 @@
     },
     "7955": {
       "market": "emerging",
-      "industry": "居家生活"
+      "industry": "居家生活",
+      "debtRatio": 72.78,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 2,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:14.571935+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "7956": {
       "market": "emerging",
@@ -192589,11 +192778,23 @@
     },
     "7946": {
       "market": "emerging",
-      "industry": "綠能環保"
+      "industry": "綠能環保",
+      "debtRatio": 48.72,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 2,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:13.390021+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "7957": {
       "market": "emerging",
-      "industry": "電機機械"
+      "industry": "電機機械",
+      "debtRatio": 40.07,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 2,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:14.576249+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "00415A": {
       "industry": "ETF",
@@ -192605,7 +192806,13 @@
     },
     "7958": {
       "market": "emerging",
-      "industry": "電機機械"
+      "industry": "電機機械",
+      "debtRatio": 11.97,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 3,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:14.860555+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "01010T": {
       "industry": "受益證券",
@@ -192674,7 +192881,13 @@
     },
     "7953": {
       "market": "emerging",
-      "industry": "其他"
+      "industry": "其他",
+      "debtRatio": 71.49,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 2,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-11T14:24:13.710671+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "7971": {
       "market": "emerging",
