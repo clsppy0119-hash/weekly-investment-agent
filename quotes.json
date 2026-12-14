@@ -31,21 +31,21 @@
       "sourceDataset": "TaiwanStockFinancialStatements,TaiwanStockBalanceSheet,TaiwanStockInfo",
       "dataset": "TaiwanStockFinancialStatements,TaiwanStockBalanceSheet,TaiwanStockInfo",
       "endpoint": "https://api.finmindtrade.com/api/v4/data",
-      "scopeHash": "0d106b6d92f0e7b7b2619b975c8e1ad167fad0bbd6b4d7ee438961f9148b4f86",
+      "scopeHash": "09c5a0cf0a829352baa4895e02927c444db88f6f88340db3e6d695260bac1f4c",
       "observationTime": null,
       "effectiveDate": "2026-09-30",
       "availableAt": "2026-11-14",
-      "retrievedAt": "2026-12-11T14:24:14.863444+00:00",
-      "ingestedAt": "2026-12-11T14:24:14.863444+00:00",
+      "retrievedAt": "2026-12-14T13:18:57.552542+00:00",
+      "ingestedAt": "2026-12-14T13:18:57.552542+00:00",
       "timezone": "UTC",
-      "contentHash": "f9da23821923965c3d601beb16b64764fb64bb64984c25af371508ab68feb7d1",
-      "schemaHash": "c652c7194f20c45cc33b5571f3996ad47a8ad5a855fe5976fa970be3c08ffef5",
+      "contentHash": "9093dc3ecadfb15095074f9046456d1dec82b573eb790588b6688f6d2268c179",
+      "schemaHash": "a0aa240d504f599b1b9419ef11a4769555bab4855a702fcfec6d9973cb7a1d06",
       "status": "success",
       "quality": "verified",
       "conflictStatus": "no_conflict",
       "visibility": "private_cache",
       "sourceDisagreements": {},
-      "snapshotContentHash": "2a4e55d8d7ef0cb1794d2d735d5b158f90482207c9eff1172cbf821ef76728cf",
+      "snapshotContentHash": "1e780d3a4c8e94be793dc1af7e61b06bffbf2e71a953aa408cfb85ade5b2fd69",
       "snapshotSchemaHash": "9beca3fae5d00cde5bd532754fb89ed74e697faa39bf35b0a511e657af53c572",
       "snapshotCodeCount": 2838,
       "availableAtBasis": "public no later than this: the earlier of the statutory TWSE filing deadline for the reported period and the date the rows were held",
@@ -188851,27 +188851,81 @@
     },
     "8329": {
       "market": "emerging",
-      "industry": "文化創意業"
+      "industry": "文化創意業",
+      "eps": 5.13,
+      "roe": 38.54,
+      "debtRatio": 22.56,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 6,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-14T13:18:56.176456+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。",
+      "roeBasis": "finmind_ttm_over_average_equity"
     },
     "8345": {
       "market": "emerging",
-      "industry": "農業科技"
+      "industry": "農業科技",
+      "eps": 6.25,
+      "roe": 20.45,
+      "debtRatio": 34.24,
+      "financialPeriod": "2026-09-30",
+      "financialHistoryYears": 3,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-14T13:18:56.130816+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。",
+      "roeBasis": "finmind_ttm_over_average_equity"
     },
     "8359": {
       "market": "emerging",
-      "industry": "觀光餐旅"
+      "industry": "觀光餐旅",
+      "eps": 12.15,
+      "roe": 17.87,
+      "debtRatio": 34.47,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 6,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-14T13:18:56.178026+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。",
+      "roeBasis": "finmind_ttm_over_average_equity"
     },
     "8458": {
       "market": "emerging",
-      "industry": "文化創意業"
+      "industry": "文化創意業",
+      "eps": -0.44,
+      "roe": -5.24,
+      "debtRatio": 4.64,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 6,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-14T13:18:57.338193+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。",
+      "roeBasis": "finmind_ttm_over_average_equity"
     },
     "8999": {
       "market": "emerging",
-      "industry": "其他"
+      "industry": "其他",
+      "eps": 3.86,
+      "roe": 12.25,
+      "debtRatio": 35.7,
+      "financialPeriod": "2026-09-30",
+      "financialHistoryYears": 4,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-14T13:18:57.548519+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。",
+      "roeBasis": "finmind_ttm_over_average_equity"
     },
     "9957": {
       "market": "emerging",
-      "industry": "鋼鐵工業"
+      "industry": "鋼鐵工業",
+      "eps": -3.68,
+      "roe": -57.92,
+      "debtRatio": 76.89,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 6,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-14T13:18:57.382043+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。",
+      "roeBasis": "finmind_ttm_over_average_equity"
     },
     "01002T": {
       "industry": "受益證券",
@@ -192895,7 +192949,13 @@
     },
     "7959": {
       "market": "emerging",
-      "industry": "其他"
+      "industry": "其他",
+      "debtRatio": 62.73,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 2,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-14T13:18:54.919437+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "00413A": {
       "industry": "ETF",
@@ -192915,7 +192975,13 @@
     },
     "7967": {
       "market": "emerging",
-      "industry": "綠能環保"
+      "industry": "綠能環保",
+      "debtRatio": 72.03,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 2,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-14T13:18:54.921663+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "7968": {
       "market": "emerging",
@@ -192935,7 +193001,13 @@
     },
     "7961": {
       "market": "emerging",
-      "industry": "綠能環保"
+      "industry": "綠能環保",
+      "debtRatio": 67.57,
+      "financialPeriod": "2026-06-30",
+      "financialHistoryYears": 3,
+      "financialSource": "FinMind 授權基本面資料",
+      "financialUpdatedAt": "2026-12-14T13:18:54.926081+00:00",
+      "financialNotes": "EPS 為近四季合計；ROE 為近四季稅後淨利／平均權益；負債比為負債／資產。"
     },
     "00420A": {
       "industry": "ETF",
