@@ -2,7 +2,7 @@
   "scope": "自動產業隊列：半導體優先，完成後依序電子其他、金融、傳產與其他、興櫃；候選股在當前隊列中優先。",
   "strategy": "industry-queue-v3",
   "credentialMode": "authenticated",
-  "updatedAt": "2026-12-22T06:05:09.771707+00:00",
+  "updatedAt": "2026-12-23T05:29:04.307156+00:00",
   "activeStage": "興櫃",
   "universeCodes": 2838,
   "currentStageCodes": 218,
@@ -13,14 +13,14 @@
   "remainingCodes": 546,
   "stageCoverage": {
     "半導體": {
-      "total": 169,
+      "total": 166,
       "reviewed": 171,
       "remaining": 0
     },
     "電子其他": {
-      "total": 944,
+      "total": 947,
       "reviewed": 930,
-      "remaining": 14
+      "remaining": 17
     },
     "金融": {
       "total": 63,
